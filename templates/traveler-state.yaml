@@ -1,0 +1,25 @@
+schema_version: 1
+traveler_id: null
+updated_at: null
+
+taste_profile:
+  compact_summary: ""
+  dimensions: []
+  dislikes: []
+  tradeoffs: []
+  anchors: []
+  unresolved_tensions: []
+
+party_profiles:
+  - id: default
+    label: "Default travel party"
+    people: []
+    hard_constraints: []
+    accessibility_needs: []
+    dietary_constraints: []
+    ages_or_life_stage_notes: []
+    recurring_interests: []
+    updated_at: null
+
+recent_context: []
+evidence: []

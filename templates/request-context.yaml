@@ -1,0 +1,27 @@
+mode: RECOMMEND
+category: ""
+
+destination:
+  country: ""
+  region: ""
+  city: ""
+  neighborhood: ""
+  landmark: ""
+  coordinates: null
+
+requested_datetime: null
+timezone: null
+party_profile_id: default
+party_overrides: []
+transport: ""
+maximum_travel_time: null
+budget: ""
+urgency: normal
+anchor: null
+hard_constraints: []
+soft_preferences: []
+required_predicates:
+  operating: true
+  open: false
+  available: false
+assumptions: []

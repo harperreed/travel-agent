@@ -1,0 +1,32 @@
+canonical_name: ""
+original_name: ""
+transliteration: ""
+category: ""
+address: ""
+coordinates: null
+fit_reasons: []
+mismatches: []
+status:
+  operating:
+    value: unknown
+    source: ""
+    source_type: ""
+    evidence_date: null
+    checked_at: null
+    note: ""
+  open:
+    value: unknown
+    requested_datetime: null
+    source: ""
+    checked_at: null
+    note: ""
+  available:
+    value: unknown
+    requested_datetime: null
+    source: ""
+    checked_at: null
+    note: ""
+official_links: []
+local_links: []
+reservation_or_ticket_links: []
+uncertainty: []
