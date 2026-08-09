@@ -109,3 +109,5 @@ Include links that help the user act:
 - map/address link when useful.
 
 Do not repeat several low-value aggregators. Do not label a link “reservation” unless it actually reaches a reservation flow or inventory page.
+
+Booking links must be first-party or a recognized booking platform matching the venue’s official identity. Do not pass along a booking page discovered only through search ranking without checking who operates it; resale, scalper, and lookalike booking sites are common.
